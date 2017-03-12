@@ -9,8 +9,11 @@ Download extension (.vsix) from this site or visit to Visual Studio Gallery: htt
 1. Enjoy the history visualization :)
 
 # Screenshots
-Menu:
+## Menu
+![Menu](https://github.com/aabiryukov/TfsVisualHistory/blob/master/Wiki/Images/Menu.png)
 
-Settings dialog:
+## Settings dialog
+![Settings Form](https://github.com/aabiryukov/TfsVisualHistory/blob/master/Wiki/Images/SettingsForm.png)
 
-Visualization screenshot:
+## Visualization screenshot
+![View](https://github.com/aabiryukov/TfsVisualHistory/blob/master/Wiki/Images/View.png)
